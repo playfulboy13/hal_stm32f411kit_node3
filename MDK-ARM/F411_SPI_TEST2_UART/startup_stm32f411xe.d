@@ -1,0 +1,1 @@
+f411_spi_test2_uart\startup_stm32f411xe.o: startup_stm32f411xe.s
